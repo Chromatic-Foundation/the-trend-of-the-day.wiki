@@ -79,13 +79,3 @@ Theme customization per section
 Additional trending sources
 
 Optional notifications for top updates
-
-Support
-
-For issues or feedback, contact us at: your-email@example.com
-
-Follow updates and report bugs on [GitHub / Project Page].
-
-✅ Tip: Poți să folosești această pagină ca README.md pe GitHub sau pe orice wiki pentru extensia ta.
-
-Poți adăuga și screenshots sau GIF-uri animate pentru a arăta popup-ul în acțiune.
